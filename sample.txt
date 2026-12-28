@@ -1,0 +1,9 @@
+Python is a powerful programming language.
+
+Python is used for artificial intelligence,
+machine learning, data science and web development.
+
+Programming is interesting.
+Learning Python makes programming easier.
+
+Python programming helps students build projects.
